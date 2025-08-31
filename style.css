@@ -1,0 +1,13 @@
+.badge-img{
+    position: relative;
+}
+
+.badge{
+    position: absolute;
+    bottom: 0;
+    color: blueviolet;
+}
+
+.card-img-top {
+    height: 220px;
+}
